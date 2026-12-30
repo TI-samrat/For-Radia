@@ -1,0 +1,8 @@
+﻿node_modules/
+dist/
+dist-single/
+merged-app/node_modules/
+merged-app/dist/
+merged-app/dist-single/
+.env
+.DS_Store
